@@ -4,7 +4,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="./assets/ascii-light.png" />
-  <img src="./assets/ascii-dark.png" width="520" alt="Joydeep Banik ASCII portrait" />
+  <img src="./assets/ascii-light.png" width="520" alt="Joydeep Banik ASCII portrait" />
 </picture>
 
 </div>
