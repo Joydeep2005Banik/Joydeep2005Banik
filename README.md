@@ -25,7 +25,7 @@
 ---
 
 
-## About Me
+## About Me:
 
 Hi, I'm Joydeep Banik, ECE undergrad at RCC Institute of Information Technology.
 
@@ -35,7 +35,7 @@ Open to SWE/BE roles (India/Remote).
 
 ---
 
-## Projects
+## Featured Projects:
 
 <table>
   <tr>
@@ -66,7 +66,7 @@ Open to SWE/BE roles (India/Remote).
 
 ---
 
-## Open-Source Contributions
+## Open-Source Contributions:
 
 - **[`satwikbasu/ferry`](https://github.com/satwikbasu/ferry/pull/11)** — Fixed Settings Appearance scroll-to-top flash on theme switch ([`ae9ef35`](https://github.com/satwikbasu/ferry/commit/ae9ef35199d22dfaba36a4a7629dd495bf7231d4))
 - **[`rohanmalhotracodes/GSoC-Organizations`](https://github.com/rohanmalhotracodes/GSoC-Organizations/pull/516)** — Added verified GitHub repository link for Canadian Centre for Computational Genomics ([`1ae6b79`](https://github.com/rohanmalhotracodes/GSoC-Organizations/commit/1ae6b79c8e0d7040240c0336f197ecac1555bb97))
@@ -75,7 +75,7 @@ Open to SWE/BE roles (India/Remote).
 
 ---
 
-## Tech stack I mostly use
+## Tech Stack:
 
 <div align="center">
 
