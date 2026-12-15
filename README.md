@@ -9,7 +9,7 @@
 
 </div>
 
-**Research Intern @ Jadavpur University**  · **Ex-SWE Intern @ Haldia Petrochemicals Ltd.** · **B.Tech ECE @ RCC Institute of Information Technology** 
+**Research Intern @ Jadavpur University** | **Ex-SWE Intern @ Haldia Petrochemicals Ltd.** | **B.Tech ECE @ RCC Institute of Information Technology** 
 
 
 
