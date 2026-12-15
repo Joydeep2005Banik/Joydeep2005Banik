@@ -29,7 +29,7 @@
 
 Hi, I'm Joydeep Banik, ECE undergrad at RCC Institute of Information Technology.
 
-I build backend systems, full-stack web platforms, and local-first terminal/desktop utilities—alongside streaming data and applied computer vision pipelines.
+I build backend systems, full-stack web apps, and CLI/desktop utilities, alongside applied computer vision pipelines.
 
 Open to SWE/BE roles (India/Remote).
 
