@@ -1,6 +1,6 @@
-# Joydeep Banik
-
 <div align="center">
+
+# Joydeep Banik
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="./assets/ascii-light.png" />
