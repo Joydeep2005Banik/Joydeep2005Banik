@@ -40,26 +40,26 @@ Open to SWE/BE roles (India/Remote).
 <table>
   <tr>
     <td width="50%" valign="top">
+      <h3><a href="https://github.com/Joydeep2005Banik/Purru">Purru ↗</a></h3>
+      <p>Lightweight 2D pixel-art desktop cat that roams, naps, and plays along your screen border. Built in Rust for Wayland and X11 with native overlays and system tray integration.</p>
+      <code>Rust</code> <code>Wayland</code> <code>X11</code> <code>Linux</code>
+    </td>
+    <td width="50%" valign="top">
       <h3><a href="https://notes-by-joydeep.vercel.app/">NotesByJoydeep ↗</a></h3>
       <p>Full-stack digital storefront for paid PDF notes with Google OAuth, Supabase row-level security, and Razorpay HMAC-verified payment webhooks. Enforces an atomic 2-download-per-order limit in PostgreSQL before issuing 60-second signed URLs from private storage.</p>
       <code>Next.js</code> <code>TypeScript</code> <code>Supabase</code> <code>PostgreSQL</code> <code>Razorpay</code>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Joydeep2005Banik/CTFy">CTFy ↗</a></h3>
       <p>Event-driven tournament &amp; CTF engine processing real-time submissions, instant point tallying, and dynamic podium medals. Built with Next.js 16 Turbopack edge caching, Zod + React Hook Form validation, and PostgreSQL profile triggers.</p>
       <code>Next.js</code> <code>TypeScript</code> <code>PostgreSQL</code> <code>Supabase</code> <code>Zod</code>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Joydeep2005Banik/KubeSense">KubeSense ↗</a></h3>
       <p>Decoupled asynchronous terminal dashboard using Python <code>asyncio</code> for concurrent Kubernetes polling, Textual UI rendering, and streaming log ingestion. Abstracts Ollama, Groq, and OpenAI via Abstract Factory and Strategy patterns with <code>pytest-asyncio</code> coverage.</p>
       <code>Python</code> <code>asyncio</code> <code>Textual</code> <code>Kubernetes</code> <code>pytest</code>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Joydeep2005Banik/Purru">Purru ↗</a></h3>
-      <p>Lightweight 2D pixel-art desktop cat that roams, naps, and plays along your screen border. Built in Rust for Wayland and X11 with native overlays and system tray integration.</p>
-      <code>Rust</code> <code>Wayland</code> <code>X11</code> <code>Linux</code>
     </td>
   </tr>
 </table>
