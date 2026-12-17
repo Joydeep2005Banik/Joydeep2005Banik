@@ -57,9 +57,9 @@ Open to SWE/BE roles (India/Remote).
       <code>Python</code> <code>asyncio</code> <code>Textual</code> <code>Kubernetes</code> <code>pytest</code>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Joydeep2005Banik/joydeepbanik.me">joydeepbanik.me ↗</a></h3>
-      <p>Minimalist personal developer portfolio and technical showcase engineered for fast static Next.js delivery. Features interactive micro-interactions, live GitHub activity, and responsive design.</p>
-      <code>Next.js</code> <code>TypeScript</code> <code>React</code> <code>Tailwind</code>
+      <h3><a href="https://github.com/Joydeep2005Banik/Purru">Purru ↗</a></h3>
+      <p>Lightweight 2D pixel-art desktop cat that roams, naps, and plays along your screen border. Built in Rust for Wayland and X11 with native overlays and system tray integration.</p>
+      <code>Rust</code> <code>Wayland</code> <code>X11</code> <code>Linux</code>
     </td>
   </tr>
 </table>
